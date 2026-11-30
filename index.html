@@ -1,147 +1,248 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio | Fatekiz</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benjamín Concha · FatekiDev — Desarrollador Full Stack</title>
+  <meta name="description" content="Portafolio de Benjamín Concha (FatekiDev), estudiante de Ingeniería Civil en Informática y desarrollador web y móvil desde Chiloé, Chile.">
+  <meta name="theme-color" content="#09090b">
+  <meta property="og:title" content="Benjamín Concha · FatekiDev">
+  <meta property="og:description" content="Desarrollador web y móvil. Proyectos: SincroCarga, Fixly, VetChiloé y más.">
+  <meta property="og:image" content="assets/projects/sincrocarga.webp">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2309090b'/><text x='50%' y='58%' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-size='16' font-weight='700' fill='%2322d3ee'>F</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
 
-    <header id="header">
-        <div class="title">
-            <h1> Portafolio | Fatekiz </h1>
-            
+  <header class="nav" id="nav">
+    <a href="#inicio" class="logo"><span class="logo-mark">F</span>fatekidev</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#proyectos">Proyectos</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#stack">Stack</a>
+      <a href="#contacto" class="nav-cta">Contacto</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero-text reveal">
+        <p class="badge"><span class="dot"></span>Disponible para práctica y proyectos</p>
+        <h1>Hola, soy <span class="grad">Benjamín</span>.<br>Construyo apps web y móviles que resuelven problemas reales.</h1>
+        <p class="lead">Estudiante de Ingeniería Civil en Informática en la Universidad de Los Lagos, desde Chiloé, Chile. Me muevo entre el backend, las bases de datos y el despliegue, con React y React Native en el frontend.</p>
+        <div class="hero-actions">
+          <a href="#proyectos" class="btn btn-primary">Ver proyectos
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+          </a>
+          <a href="https://github.com/fatekiDev" target="_blank" rel="noopener" class="btn btn-ghost">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12a11.5 11.5 0 0 0 7.9 10.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5Z"/></svg>
+            GitHub
+          </a>
         </div>
-
-    </header>
-    
-    <hr id ="hr_header">
-
-    <div class="sec_about_me">
-        <div class="con_about_me">
-            <div class="con_img"> <img class="personal_photo" src="assets/img/mi_foto.JPG" alt="Foto_personal"  height="500"></div>
-            <div class="cont_text">
-
-                <div class="con_title">
-                    <h1>Hola! Soy Benjamin Concha/Fatekiz</h1>
-                </div>
-
-                <div class="paragraph">
-                    <p> Soy Chileno, nacido y criado en Santiago de Chile 
-                        donde complete mis estudios básicos y la mitad de los estudios medios, actualmente me encuentro viviendo en Chiloé (Sur de Chile), lugar donde terminé mis estudios medios 
-                        y ahora cursando mi enseñanza superior en la Universidad. Tengo 19 años y estoy en el segundo año de Ingeniería civíl en informática (ICINF) en la 
-                        <a style="color: white;" href="https://www.ulagos.cl/">Universidad De Los Lagos</a> donde estoy feliz obteniendo conocimientos en programación 
-                        y estudiando diferentes áreas de esta hermosa carrera.<br><br>
-                        <p id="mini-p">Hasta el día los ramos de programación que he aprobado son:</p>
-                        <div id="ramos">
-                            <ul style="list-style-position: inside; margin: 0; padding: 0;">
-                                <li style="margin-bottom: 5px;">Introducción a la programación ✅</li>
-                                <li style="margin-bottom: 5px;">Programación Orientada a Objetos ✅</li>
-                                <li>Estructura de Datos ⏳</li>
-                            </ul>
-                        </div>
-                        <br> 
-                        <p id="mini-p2"> Hasta el día de hoy he aprendido los siguientes lenguajes de programación: </p>
-                        <div id="languajes">
-                            <ul style="list-style-position: inside; margin: 0; padding: 0;">
-                                <li style="margin-bottom: 5px;"> Lenguajes: Python, Java, JavaScript, Dart✅</li>
-                                <li style="margin-bottom: 5px;">Frameworks: Flutter, React ⏳</li>
-                                <li> So: Windows 💻 </li>
-                            </ul>
-                        </div>
-                        <br>
-                        <p id="mini-p3">En cuanto a mis habilidades, soy rápido para aprender, me gusta trabajar en equipo, soy responsable
-                        y soy consciente de lo necesario que es mantenerse actualizado y estudiando en el mundo de la tecnología
-                        y la programación, por lo que siempre estoy buscando aprender algo nuevo. Me gusta mucho el desarrollo de aplicaciones móviles y web. </p> 
-                    </p>
-                </div>
-            </div>
+        <ul class="hero-stats">
+          <li><strong>6°</strong><span>semestre ICINF</span></li>
+          <li><strong>20+</strong><span>repos públicos</span></li>
+          <li><strong>3</strong><span>apps en producción</span></li>
+        </ul>
+      </div>
+      <div class="hero-photo reveal">
+        <div class="photo-frame">
+          <img src="assets/img/foto.webp" alt="Foto de Benjamín Concha" width="600" height="1066">
         </div>
-    </div>
+        <div class="floating-card fc-1"><span class="mono">~/chiloé</span> 📍 Chile</div>
+        <div class="floating-card fc-2"><span class="pulse"></span>React · Node · PostgreSQL</div>
+      </div>
+    </section>
 
-    <hr id="hr_about_me">
+    <!-- PROYECTOS -->
+    <section class="section" id="proyectos">
+      <div class="section-head reveal">
+        <p class="eyebrow">01 — Proyectos destacados</p>
+        <h2>Lo que he construido</h2>
+        <p class="muted">Proyectos universitarios y personales, de la idea al despliegue.</p>
+      </div>
 
-    <div class="sec_portfolio_works">
-        <div class="con_portfolio_works">  <!-- row-->
-
-            <div class="con_portfolio"> <!-- column (Title / GH_img - GH_description)-->
-
-                <div id="port_title">
-                    <h1 > Mi Portafolio de GitHub</h1>
-                    <div class="sub_title">
-                        <h3> (Haz click en la imagen para redireccionarte a mi GitHub)</h3>
-                    </div>
-
-                </div>
-    
-                <div class="gh_img_desc"> <!-- Row for image and for description-->
-
-                    <div class="gh_image">
-                        <a href="https://github.com/Fatekiz"><img src="assets/img/photo-gh.png" alt="photo-My_GitHub"></a>
-                    </div>
-                    <div class="gh_desc">
-                        <p> Haciendo click en la imagen podrás entrar a <a href="https://github.com/Fatekiz">mi perfil de GitHub</a>, donde tengo
-                            una breve presentación mía, pero más importante, un seguimiento y mis contribuciones de trabajos junto con proyectos en los cuales 
-                            he participado. De igual manera mis estudios en los lenguajes y frameworks previamente mencionados en los cuales constantemente voy subiendo <br>
-                            mini-proyectos o ejercicios relacionados a mis estudios personales.
-
-                        </p>
-                    </div>
-                </div>    
-
-            </div>
-
-            <div class="con_works"> <!--Column-->
-
-                <div id="works_title">
-                    <h1>Mis proyectos y trabajos</h1>
-                </div>
-                
-                <div class="works"> <!--column-->
-
-                    <div class="work1"> <!--Row-->
-                        <div class="work_imgs">
-                            <img id="img1" src="assets/img/chiloeXplora.png" alt="imagen_de_proyecto_1">
-                        </div>
-                        <div class="desc1"> <!--Column (titulo, abajo desc)-->
-                            <h1 class="projecttitle1">ChiloeXplora</h1>
-                            <p class="projectdesc1"> Proyecto de página web realizado en conjunto con 2 estudiantes más en el primer año
-                                de la carrera, el cual consiste en una página web informativa sobre la isla de Chiloé,
-                                donde se pueden encontrar diferentes lugares turísticos, gastronomía, cultura y tradiciones de la isla
-                                y de esta manera, con ayuda del sitio web hacer publicidad y lograr mas turísmo a esta isla de Chile. </p>
-                        </div>
-
-
-
-                    </div>
-                    
-                    <div class="work2"> <!--Row-->
-                        <div class="work_imgs">
-                            <img id="img2" src="assets/img/chiloeXplora.png" alt="imagen_de_proyecto_2">
-                        </div>
-                        
-                        <div class="desc2">
-                            <h1>ChiloeXplora2.0</h1>
-                            <p class="projectdesc2"> Proyecto de página web realizado en conjunto con 2 estudiantes más en el primer año
-                                de la carrera, el cual consiste en una página web informativa sobre la isla de Chiloé,
-                                donde se pueden encontrar diferentes lugares turísticos, gastronomía, cultura y tradiciones de la isla
-                                y de esta manera, con ayuda del sitio web hacer publicidad y lograr mas turísmo a esta isla de Chile. </p>
-                        </div>
-
-                </div>
-            </div>
+      <!-- SincroCarga -->
+      <article class="project reveal">
+        <div class="project-media">
+          <div class="browser">
+            <div class="browser-bar"><i></i><i></i><i></i><span>sincro-carga.vercel.app</span></div>
+            <img src="assets/projects/sincrocarga.webp" alt="Página de inicio de SincroCarga" loading="lazy">
+          </div>
         </div>
-    </div>
+        <div class="project-body">
+          <div class="project-meta"><span class="tag tag-live">● En producción</span><span class="mono muted">2025 · Equipo de 4</span></div>
+          <h3>SincroCarga</h3>
+          <p>Plataforma de <strong>matching logístico para Chiloé</strong>: conecta camiones con espacio disponible y empresas con carga por transportar, para reducir viajes de retorno vacíos y costos de peaje en el canal de Chacao.</p>
+          <ul class="bullets">
+            <li>Roles de cliente, camionero y admin con sesiones y contraseñas cifradas (bcrypt)</li>
+            <li>Cotización calculada en el servidor, panel admin y seguimiento con mapa (Leaflet)</li>
+            <li>Mi rol: <strong>backend y despliegue</strong> — API Express 5 + PostgreSQL, CI con GitHub Actions</li>
+          </ul>
+          <ul class="chips"><li>React 19</li><li>Express 5</li><li>PostgreSQL</li><li>Leaflet</li><li>Vercel · Render · Neon</li></ul>
+          <div class="project-links">
+            <a href="https://sincro-carga.vercel.app" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Ver demo ↗</a>
+            <a href="https://github.com/fatekiDev/SincroCarga-ProyectoWeb" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Código</a>
+          </div>
+        </div>
+      </article>
 
+      <!-- Fixly -->
+      <article class="project project-alt reveal">
+        <div class="project-media phones">
+          <img src="assets/projects/fixly-M1-Mis-alertas.webp" alt="Fixly: pantalla Mis alertas" loading="lazy" class="phone p1">
+          <img src="assets/projects/fixly-M3-Detalle-de-alerta.webp" alt="Fixly: detalle de alerta" loading="lazy" class="phone p2">
+          <img src="assets/projects/fixly-E1-Bandeja-de-alertas.webp" alt="Fixly: bandeja del encargado" loading="lazy" class="phone p3">
+        </div>
+        <div class="project-body">
+          <div class="project-meta"><span class="tag tag-dev">● En desarrollo</span><span class="mono muted">App móvil</span></div>
+          <h3>Fixly</h3>
+          <p><strong>Reporta, asigna y resuelve.</strong> App móvil para detectar y gestionar averías en instituciones con mucha gente: un miembro publica una alerta con foto, el encargado del área la resuelve y sube evidencia, y quien reportó gana puntos.</p>
+          <ul class="bullets">
+            <li>Tres roles (miembro, encargado, administrador) con moderación y verificación de cierres</li>
+            <li>API REST con JWT, subida de fotos autenticada y notificaciones push (Expo + FCM)</li>
+            <li>Diseño propio en Figma: minimalista tipo iOS con acentos azul y cian</li>
+          </ul>
+          <ul class="chips"><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Node.js</li><li>MongoDB</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/fatekiDev/Fixly" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Ver repositorio ↗</a>
+          </div>
+        </div>
+      </article>
 
+      <!-- VetChiloé -->
+      <article class="project reveal">
+        <div class="project-media">
+          <div class="browser">
+            <div class="browser-bar"><i></i><i></i><i></i><span>vet-chiloe-navy.vercel.app</span></div>
+            <img src="assets/projects/vetchiloe.webp" alt="Sistema de pacientes de VetChiloé" loading="lazy">
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta"><span class="tag tag-live">● En producción</span><span class="mono muted">Sistema web</span></div>
+          <h3>VetChiloé</h3>
+          <p>Sistema de información para <strong>clínicas veterinarias</strong>: registro y seguimiento de pacientes y sus fichas clínicas, con una interfaz moderna y responsiva.</p>
+          <ul class="bullets">
+            <li>Arquitectura en capas: presentación, rutas/controladores, lógica de negocio y acceso a datos</li>
+            <li>Validación de RUT, especie y edad, detección de duplicados y número de atención</li>
+            <li>API Express con códigos HTTP correctos (201, 404, 409, 422)</li>
+          </ul>
+          <ul class="chips"><li>React</li><li>Vite</li><li>Express</li><li>REST API</li></ul>
+          <div class="project-links">
+            <a href="https://vet-chiloe-navy.vercel.app" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Ver demo ↗</a>
+            <a href="https://github.com/fatekiDev/vetChiloe" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Código</a>
+          </div>
+        </div>
+      </article>
 
-    
+      <!-- Otros -->
+      <div class="section-head small reveal">
+        <p class="eyebrow">Más proyectos</p>
+      </div>
+      <div class="mini-grid">
+        <a class="mini reveal" href="https://github.com/fatekiDev/kiosk-pos" target="_blank" rel="noopener">
+          <div class="mini-icon">🧾</div>
+          <h4>Kiosk POS</h4>
+          <p>Punto de venta e inventario offline para negocios pequeños: escáner de códigos, stock y reportes de caja.</p>
+          <ul class="chips sm"><li>React</li><li>Express</li><li>SQLite</li></ul>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="mini reveal" href="https://aura-lux-mu.vercel.app" target="_blank" rel="noopener">
+          <img class="mini-thumb" src="assets/projects/auralux.webp" alt="Propuesta de tienda Aura Lux" loading="lazy">
+          <h4>Aura Lux</h4>
+          <p>Propuesta de tienda online para una perfumería: catálogo, test olfativo y pedidos por WhatsApp.</p>
+          <ul class="chips sm"><li>React 19</li><li>Tailwind 4</li><li>Framer Motion</li></ul>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="mini reveal" href="https://github.com/fatekiDev/Crud_UserMagementSystem" target="_blank" rel="noopener">
+          <div class="mini-icon">🗄️</div>
+          <h4>User Management CRUD</h4>
+          <p>CRUD completo con API REST, login con JWT y base de datos relacional.</p>
+          <ul class="chips sm"><li>Node.js</li><li>Express</li><li>MySQL</li></ul>
+          <span class="arrow">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section class="section" id="sobre-mi">
+      <div class="section-head reveal">
+        <p class="eyebrow">02 — Sobre mí</p>
+        <h2>Un poco de mí</h2>
+      </div>
+      <div class="bento">
+        <div class="card card-lg reveal">
+          <p>Nací y crecí en <strong>Santiago</strong>, y hoy vivo en <strong>Chiloé</strong>, en el sur de Chile, donde estudio <strong>Ingeniería Civil en Informática</strong> en la Universidad de Los Lagos.</p>
+          <p class="muted">Me gusta el desarrollo de aplicaciones web y móviles, sobre todo cuando resuelven algo concreto de mi entorno: la logística de la isla, la gestión de una clínica o las averías de mi propia universidad. Aprendo rápido, trabajo bien en equipo y siempre estoy aprendiendo algo nuevo.</p>
+        </div>
+        <div class="card reveal">
+          <p class="eyebrow">Formación</p>
+          <h4>Ing. Civil en Informática</h4>
+          <p class="muted">Universidad de Los Lagos · Campus Chiloé</p>
+        </div>
+        <div class="card reveal">
+          <p class="eyebrow">Enfoque</p>
+          <h4>Backend &amp; despliegue</h4>
+          <p class="muted">APIs REST, bases de datos SQL/NoSQL y CI/CD</p>
+        </div>
+        <div class="card card-wide reveal">
+          <p class="eyebrow">También</p>
+          <p class="muted">Ayudante de programación en Python · Proyecto Datalab de ciencia de datos en la universidad · Juegos en Pygame y apps en Flutter</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="section" id="stack">
+      <div class="section-head reveal">
+        <p class="eyebrow">03 — Stack</p>
+        <h2>Herramientas que uso</h2>
+      </div>
+      <div class="stack-grid reveal">
+        <div class="stack-col">
+          <h4>Lenguajes</h4>
+          <ul class="chips"><li>JavaScript</li><li>TypeScript</li><li>Python</li><li>Java</li><li>C++</li><li>Dart</li><li>SQL</li></ul>
+        </div>
+        <div class="stack-col">
+          <h4>Frontend &amp; móvil</h4>
+          <ul class="chips"><li>React</li><li>React Native</li><li>Expo</li><li>Vite</li><li>Tailwind CSS</li><li>Flutter</li></ul>
+        </div>
+        <div class="stack-col">
+          <h4>Backend &amp; datos</h4>
+          <ul class="chips"><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>SQLite</li></ul>
+        </div>
+        <div class="stack-col">
+          <h4>DevOps &amp; herramientas</h4>
+          <ul class="chips"><li>Git &amp; GitHub</li><li>GitHub Actions</li><li>Vercel</li><li>Render</li><li>Docker</li><li>Figma</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section contact reveal" id="contacto">
+      <p class="eyebrow">04 — Contacto</p>
+      <h2>¿Trabajamos juntos?</h2>
+      <p class="muted">Estoy abierto a prácticas, proyectos freelance y colaboraciones. Escríbeme por GitHub y conversemos.</p>
+      <div class="hero-actions center">
+        <a href="https://github.com/fatekiDev" target="_blank" rel="noopener" class="btn btn-primary">github.com/fatekiDev ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="mono">© <span id="year"></span> Benjamín Concha · FatekiDev</span>
+    <span class="muted">Hecho desde Chiloé 🌊</span>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
